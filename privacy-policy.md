@@ -1,6 +1,6 @@
 # Lyrichord Privacy Policy
 
-_Last updated: November 17, 2026_
+_Last updated: December 1, 2026_
 
 Lyrichord is a songwriting notebook: you write lyrics, put chords over them, play the chords and record your voice. This policy explains what happens to your data. In short: **your songs and recordings stay on your phone.** The app sends only anonymous crash reports and feature-usage counts, and you can turn that off.
 
@@ -18,20 +18,20 @@ The app asks for microphone access only for these features, and uses the microph
 - dictating chords by voice, if you use it.
 
 ## Voice chord entry
-If you tap the microphone to say chords, your phone's speech recognition service turns your speech into text. On most Android phones this is Google's speech service, which may process the audio on Google's servers under [Google's Privacy Policy](https://policies.google.com/privacy). The app receives only the recognised text and keeps only the chords. You can always type chords instead.
+If you tap the microphone to say chords, your phone's speech recognition service turns your speech into text. On most Android phones this is Google's speech service, which may process the audio on Google's servers under [Google's Privacy Policy](https://policies.google.com/privacy). On iPhone and iPad it is Apple's speech recognition, which may send the audio to Apple under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). The app receives only the recognised text and keeps only the chords. You can always type chords instead.
 
 ## Backups and sharing
-- If **Android backup** is turned on in your phone settings, your songs are included in your phone's backup to your Google account, under Google's terms. You can turn this off in your phone settings.
+- If **Android backup** is turned on in your phone settings, your songs are included in your phone's backup to your Google account, under Google's terms. On iPhone and iPad, the same applies to **iCloud Backup** and your Apple Account, under Apple's terms. You can turn this off in your phone settings.
 - When you choose **Back up all songs**, **Share as PDF** or **Copy for Suno**, the file or text goes only where you send it (for example Google Drive, email or another app).
 
 ## Purchases
-Subscriptions are paid through **Google Play**. We do not receive your card details, name or email.
+Subscriptions are paid through **Google Play** or the **App Store**. We do not receive your card details, name or email.
 
-To check whether Pro is active, the app uses **RevenueCat**, a subscription service. RevenueCat receives a random app user ID created by the app, your purchase details from Google Play (which plan, purchase and renewal dates, price and currency, store country) and basic device information (app version, Android version). It does not receive your songs, recordings or Google account. RevenueCat processes this data on our behalf under its [privacy policy](https://www.revenuecat.com/privacy). Purchase records are kept while your subscription is active and as long as needed for accounting and tax obligations.
+To check whether Pro is active, the app uses **RevenueCat**, a subscription service. RevenueCat receives a random app user ID created by the app, your purchase details from Google Play or the App Store (which plan, purchase and renewal dates, price and currency, store country) and basic device information (app version, Android or iOS version). It does not receive your songs, recordings, Google account or Apple Account. RevenueCat processes this data on our behalf under its [privacy policy](https://www.revenuecat.com/privacy). Purchase records are kept while your subscription is active and as long as needed for accounting and tax obligations.
 
 ## Crash reports and usage statistics
 To fix crashes and see which features help people, the app uses **Firebase Crashlytics** and **Google Analytics for Firebase**, services provided by Google.
-- **Crash reports** contain technical details of the error (where in the app it happened), the phone model, Android version and app version.
+- **Crash reports** contain technical details of the error (where in the app it happened), the phone model, Android or iOS version and app version.
 - **Usage statistics** record app events such as "song created", "chords played", "stage mode opened", "Pro screen shown" or "subscription started", with a random app-instance identifier, approximate country (from the network) and device information.
 - They **never** include your lyrics, song titles, chords, recordings, contacts or account details.
 - The **advertising ID is not collected**, ad personalisation is off, and the data is not used for ads or sold.
