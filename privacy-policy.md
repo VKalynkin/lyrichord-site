@@ -1,8 +1,8 @@
-# Lyrichord Privacy Policy
+# Versechord Privacy Policy
 
 _Last updated: December 1, 2026_
 
-Lyrichord is a songwriting notebook: you write lyrics, put chords over them, play the chords and record your voice. This policy explains what happens to your data. In short: **your songs and recordings stay on your phone.** The app sends only anonymous crash reports and feature-usage counts, and you can turn that off.
+Versechord is a songwriting notebook: you write lyrics, put chords over them, play the chords and record your voice. This policy explains what happens to your data. In short: **your songs and recordings stay on your phone.** The app sends only anonymous crash reports and feature-usage counts, and you can turn that off.
 
 ## What stays on your device
 - **Songs** (lyrics, chords, titles) are stored as files on your phone.
@@ -37,7 +37,7 @@ To fix crashes and see which features help people, the app uses **Firebase Crash
 - The **advertising ID is not collected**, ad personalisation is off, and the data is not used for ads or sold.
 - Data is processed by Google under the [Firebase privacy information](https://firebase.google.com/support/privacy) and kept for a limited time (crash reports up to 90 days, usage statistics up to 14 months).
 
-You can turn both off at any time in **Settings → Help improve Lyrichord**.
+You can turn both off at any time in **Settings → Help improve Versechord**.
 
 ## Ads
 The app shows no ads and does not sell personal data or share it for advertising. The services named above (Google Firebase, RevenueCat) process data only on our behalf.
