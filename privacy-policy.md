@@ -51,7 +51,7 @@ Delete a song in the app, or uninstall the app to remove all songs, recordings a
 To have crash reports, usage statistics or purchase records deleted from Firebase and RevenueCat, email us from the address in the Contact section. Records we must keep by law (for example for tax) are kept only as long as required.
 
 ## Contact
-Questions about privacy: [lyrichord.songs@gmail.com](mailto:lyrichord.songs@gmail.com)
+Questions about privacy: [support@versechord.com](mailto:support@versechord.com)
 
 ## Changes
 If this policy changes, we will update the date above and, for important changes, tell you in the app.
